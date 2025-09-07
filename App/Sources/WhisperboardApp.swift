@@ -26,5 +26,8 @@ struct WhisperBoardApp: App {
         AppView()
       }
     }
+    .appShortcuts([
+      TranscribeShortcut()
+    ])
   }
 }
